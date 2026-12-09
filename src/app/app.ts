@@ -1,6 +1,7 @@
 import { Component, computed, signal } from '@angular/core';
 import {
   Language,
+  languageFlags,
   languageLabels,
   metadataByLanguage,
   TranslationKey,
@@ -16,6 +17,7 @@ import {
 export class App {
   protected readonly currentYear = new Date().getFullYear();
   protected readonly languages = Object.entries(languageLabels) as [Language, string][];
+  protected readonly languageFlags = languageFlags;
   protected readonly language = signal<Language>(this.detectLanguage());
   protected readonly translation = computed(() => translations[this.language()]);
 

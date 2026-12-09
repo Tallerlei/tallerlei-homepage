@@ -383,6 +383,12 @@ export const languageLabels: Record<Language, string> = {
   'zh-CN': '简体中文',
 };
 
+export const languageFlags: Record<Language, string> = {
+  de: '🇩🇪',
+  'en-GB': '🇬🇧',
+  'zh-CN': '🇨🇳',
+};
+
 export const metadataByLanguage: Record<
   Language,
   { title: string; description: string; ogLocale: string }

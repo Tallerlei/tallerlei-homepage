@@ -98,7 +98,7 @@ img {
   align-items: center;
   justify-content: space-between;
   min-height: 76px;
-  padding: 14px max(24px, calc((100vw - 1180px) / 2));
+  padding: 14px 8px 14px max(24px, calc((100vw - 1180px) / 2));
   border-bottom: 1px solid rgb(23 25 22 / 10%);
   background: rgb(245 243 237 / 88%);
   backdrop-filter: blur(18px);
@@ -148,6 +148,7 @@ img {
 
 .header-actions {
   display: flex;
+  flex: 0 0 auto;
   align-items: center;
   gap: 20px;
 }
@@ -155,28 +156,29 @@ img {
 .language-picker {
   position: relative;
   flex: 0 0 auto;
+  margin-left: 4px;
 }
 
 .language-picker select {
   appearance: none;
+  width: 57px;
   min-height: 36px;
-  padding: 7px 34px 7px 13px;
+  padding: 4px 25px 4px 10px;
   border: 1px solid var(--line);
   border-radius: 100px;
   color: var(--ink);
-  background: rgb(255 254 251 / 70%);
+  background: rgb(255 254 251 / 75%);
   font: inherit;
-  font-size: 0.76rem;
-  font-weight: 700;
+  font-size: 1rem;
   cursor: pointer;
 }
 
 .language-picker::after {
   position: absolute;
   top: 50%;
-  right: 13px;
-  width: 7px;
-  height: 7px;
+  right: 11px;
+  width: 6px;
+  height: 6px;
   pointer-events: none;
   border-right: 1.5px solid var(--ink);
   border-bottom: 1.5px solid var(--ink);
@@ -1148,7 +1150,8 @@ h3 {
 
   .site-header {
     min-height: 66px;
-    padding-inline: 16px;
+    padding-left: 16px;
+    padding-right: 8px;
   }
 
   .brand > span:last-child {
@@ -1167,17 +1170,18 @@ h3 {
 
   .header-actions {
     gap: 10px;
+    margin-left: auto;
   }
 
   .language-picker select {
-    width: 82px;
+    width: 53px;
     min-height: 32px;
-    padding: 6px 28px 6px 10px;
-    font-size: 0.68rem;
+    padding: 3px 23px 3px 9px;
+    font-size: 0.92rem;
   }
 
   .language-picker::after {
-    right: 11px;
+    right: 10px;
   }
 
   .hero {

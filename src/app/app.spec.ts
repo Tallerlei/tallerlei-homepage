@@ -42,6 +42,7 @@ describe('App', () => {
     expect(compiled.querySelector('h1')?.textContent).toContain('Ich entwickle nützliche Software');
     expect(document.title).toContain('Senior Software Developer & KI');
     expect(compiled.querySelector('select')?.getAttribute('aria-label')).toBe('Sprache');
+    expect(compiled.querySelector<HTMLSelectElement>('select')?.value).toBe('de');
   });
 
   it('should fall back to UK English for unsupported browser languages', () => {

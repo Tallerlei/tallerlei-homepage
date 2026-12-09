@@ -12,12 +12,15 @@
       <a href="#community">{{ t('communityNav') }}</a>
       <a href="#contact">{{ t('contactNav') }}</a>
     </nav>
-    <label class="language-picker">
+    <label class="language-picker" [attr.title]="t('languageLabel')">
       <span class="sr-only">{{ t('languageLabel') }}</span>
       <select [value]="language()" (change)="onLanguageChange($event)"
               [attr.aria-label]="t('languageLabel')">
         @for (option of languages; track option[0]) {
-          <option [value]="option[0]" [selected]="option[0] === language()">{{ option[1] }}</option>
+          <option [value]="option[0]" [selected]="option[0] === language()"
+                  [attr.aria-label]="option[1]">
+            {{ languageFlags[option[0]] }}
+          </option>
         }
       </select>
     </label>
