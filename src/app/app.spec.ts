@@ -54,4 +54,16 @@ describe('App', () => {
       'I build useful software',
     );
   });
+
+  it('should keep embedded app previews in their original language', () => {
+    localStorage.setItem('tallerlei-language', 'zh-CN');
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+
+    expect(compiled.querySelector('.deals-media')?.textContent).toContain('Opportunity monitor');
+    expect(compiled.querySelector('.deals-media')?.textContent).toContain('Market window');
+    expect(compiled.querySelector('.analyzer-media')?.textContent).toContain('Concentration signal');
+    expect(compiled.querySelector('.analyzer-media')?.textContent).toContain('Portfolio value');
+  });
 });
