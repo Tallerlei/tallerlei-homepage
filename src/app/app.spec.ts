@@ -2,6 +2,11 @@ import { TestBed } from '@angular/core/testing';
 import { App } from './app';
 
 describe('App', () => {
+  afterEach(() => {
+    localStorage.removeItem('tallerlei-language');
+    document.documentElement.lang = 'en';
+  });
+
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
@@ -25,5 +30,28 @@ describe('App', () => {
     expect(compiled.querySelector('a[href="https://discgolf.tallerlei.de/"]')).toBeTruthy();
     expect(compiled.querySelector('a[href="/impressum.html"]')).toBeTruthy();
     expect(compiled.querySelector('a[href="/datenschutz.html"]')).toBeTruthy();
+  });
+
+  it('should use a supported saved language and update the document metadata', () => {
+    localStorage.setItem('tallerlei-language', 'de');
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+    const compiled = fixture.nativeElement as HTMLElement;
+
+    expect(document.documentElement.lang).toBe('de');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Ich entwickle nützliche Software');
+    expect(document.title).toContain('Senior Software Developer & KI');
+    expect(compiled.querySelector('select')?.getAttribute('aria-label')).toBe('Sprache');
+  });
+
+  it('should fall back to UK English for unsupported browser languages', () => {
+    spyOnProperty(window.navigator, 'languages', 'get').and.returnValue(['fr-FR']);
+    const fixture = TestBed.createComponent(App);
+    fixture.detectChanges();
+
+    expect(document.documentElement.lang).toBe('en-GB');
+    expect(fixture.nativeElement.querySelector('h1')?.textContent).toContain(
+      'I build useful software',
+    );
   });
 });

@@ -104,6 +104,10 @@ img {
   backdrop-filter: blur(18px);
 }
 
+.header-actions {
+  margin-left: auto;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -140,6 +144,55 @@ img {
 
 .site-nav a:hover {
   color: var(--ink);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.language-picker {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.language-picker select {
+  appearance: none;
+  min-height: 36px;
+  padding: 7px 34px 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  color: var(--ink);
+  background: rgb(255 254 251 / 70%);
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.language-picker::after {
+  position: absolute;
+  top: 50%;
+  right: 13px;
+  width: 7px;
+  height: 7px;
+  pointer-events: none;
+  border-right: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  content: '';
+  transform: translateY(-68%) rotate(45deg);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .hero {
@@ -527,6 +580,32 @@ h3 {
   color: rgb(23 25 22 / 64%);
   font-size: 0.76rem;
   font-weight: 600;
+}
+
+.phone-feature-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.phone-feature-list li {
+  position: relative;
+  padding-left: 15px;
+}
+
+.phone-feature-list li::before {
+  position: absolute;
+  top: 0.46em;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  content: '';
 }
 
 .deals-media {
@@ -1081,8 +1160,24 @@ h3 {
     font-size: 0.78rem;
   }
 
+  .site-nav a:nth-child(2),
   .site-nav a:nth-child(3) {
     display: none;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .language-picker select {
+    width: 82px;
+    min-height: 32px;
+    padding: 6px 28px 6px 10px;
+    font-size: 0.68rem;
+  }
+
+  .language-picker::after {
+    right: 11px;
   }
 
   .hero {
@@ -1131,6 +1226,11 @@ h3 {
 
   .project-media figcaption {
     gap: 20px;
+  }
+
+  .phone-feature-list {
+    grid-template-columns: 1fr;
+    gap: 7px;
   }
 
   .dashboard-kpis > div {
