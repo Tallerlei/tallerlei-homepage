@@ -75,6 +75,10 @@
           A personal disc golf companion centred on round scoring, putting practice, statistics,
           records and achievements, with dedicated course support for Finsterwalde.
         </p>
+        <p class="project-problem">
+          <strong>Why it exists:</strong> keep a round usable on the course, even with weak
+          connectivity, while still making the history worth returning to.
+        </p>
         <ul class="project-details">
           <li>Rounds for 1–8 players with flexible hole selection</li>
           <li>Putting practice, streaks, records and achievements</li>
@@ -97,12 +101,12 @@
         </div>
       </div>
       <figure class="project-media discgolf-media">
-        <div class="phone-frame" itemprop="image">
+        <div class="phone-frame">
           <div class="phone-island" aria-hidden="true"></div>
           <div class="phone-screen">
             <img src="assets/discgolf-mobile.png"
                  alt="Mobile view of the Finsterwalde Discgolf app"
-                 width="390" height="844" loading="lazy">
+                 width="390" height="844" loading="lazy" itemprop="image">
           </div>
         </div>
         <figcaption>
@@ -122,6 +126,10 @@
         <p class="project-summary" itemprop="description">
           A market-monitoring dashboard that turns a noisy stream of Kleinanzeigen listings into
           comparable prices, fresh opportunities and lifecycle insights for used PCs and GPUs.
+        </p>
+        <p class="project-problem">
+          <strong>Why it exists:</strong> make fragmented listings comparable without hiding
+          freshness, price changes or weak market depth behind a single score.
         </p>
         <ul class="project-details">
           <li>Tracks new listings, price drops and price increases</li>
@@ -177,6 +185,69 @@
         <figcaption>
           <span>Price history</span>
           <span>Actionable opportunities</span>
+        </figcaption>
+      </figure>
+    </article>
+
+    <article class="project project-analyzer" itemscope itemtype="https://schema.org/SoftwareApplication">
+      <div class="project-copy">
+        <div class="project-kicker">
+          <span>03</span>
+          <span>In development · Concept preview</span>
+        </div>
+        <h3 itemprop="name">Portfolio Analyzer</h3>
+        <p class="project-summary" itemprop="description">
+          An AI-assisted portfolio workspace that turns scattered project data into a clear view
+          of risk, concentration, performance and possible actions.
+        </p>
+        <p class="project-problem">
+          <strong>Goal:</strong> use AI to explain signals and draft follow-up questions—not to
+          hide the underlying data, calculations or uncertainty.
+        </p>
+        <ul class="project-details">
+          <li>Normalises holdings and market context from multiple inputs</li>
+          <li>Explains concentration, volatility and scenario signals</li>
+          <li>Keeps calculations traceable beside AI-generated summaries</li>
+          <li>Designed around user control, source visibility and privacy</li>
+        </ul>
+        <div class="tags" aria-label="Planned technologies and concepts">
+          <span>Angular</span><span>TypeScript</span><span>Data analysis</span><span>AI workflows</span>
+        </div>
+        <p class="development-note">
+          This is an early concept preview. Details and the live project will be added when the
+          implementation is ready.
+        </p>
+      </div>
+      <figure class="project-media analyzer-media" aria-label="Portfolio Analyzer concept preview">
+        <div class="analyzer-window">
+          <div class="analyzer-header">
+            <div><small>PORTFOLIO ANALYZER</small><strong>Overview</strong></div>
+            <span class="concept-pill">Concept</span>
+          </div>
+          <div class="portfolio-balance">
+            <small>Portfolio value</small>
+            <strong>€ 48,620</strong>
+            <span>+6.8% · 12 months</span>
+          </div>
+          <div class="allocation-ring">
+            <div><strong>72%</strong><small>diversified</small></div>
+          </div>
+          <div class="analysis-card">
+            <span class="analysis-icon">AI</span>
+            <div>
+              <strong>Concentration signal</strong>
+              <p>Two positions account for 31% of the portfolio. Review the exposure before adding risk.</p>
+            </div>
+          </div>
+          <div class="metric-row">
+            <div><small>Risk level</small><strong>Moderate</strong></div>
+            <div><small>Cash share</small><strong>14%</strong></div>
+            <div><small>Positions</small><strong>18</strong></div>
+          </div>
+        </div>
+        <figcaption>
+          <span>Traceable metrics</span>
+          <span>AI-assisted explanation</span>
         </figcaption>
       </figure>
     </article>
@@ -254,6 +325,9 @@
       <h2>Have a useful problem to solve?</h2>
     </div>
     <div class="footer-links">
+      <p class="footer-context">
+        Happy to talk shop about web architecture, practical AI, developer tooling or disc golf.
+      </p>
       <a href="mailto:info@tallerlei.de">info@tallerlei.de</a>
       <a href="https://www.linkedin.com/in/matthias-tallarek-923967136/"
          target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
@@ -263,6 +337,10 @@
   </div>
   <div class="shell footer-meta">
     <span>© {{ currentYear }} Matthias Tallarek</span>
-    <span>No tracking. No cookies. Just the work.</span>
+    <nav aria-label="Legal">
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+    </nav>
+    <span>No tracking. No cookies.</span>
   </div>
 </footer>

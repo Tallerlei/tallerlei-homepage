@@ -28,6 +28,10 @@ Market intelligence dashboard for comparing Kleinanzeigen listings. It tracks li
 - Live: https://tallerlei.github.io/kleinanzeigen-deals/
 - Source: https://github.com/Tallerlei/kleinanzeigen-deals
 
+### Portfolio Analyzer
+
+Early concept for an AI-assisted portfolio workspace. It is intended to combine traceable financial metrics with AI-generated explanations, source visibility and user control. No live application or finished AI claims are represented yet.
+
 ## AI approach
 
 AI is treated as a product capability rather than a headline. Preferred uses are AI-assisted development, workflow automation and data-heavy analysis where output quality, user control, privacy and maintainability remain explicit.
@@ -36,3 +40,5 @@ AI is treated as a product capability rather than a headline. Preferred uses are
 
 - Email: info@tallerlei.de
 - Website: https://tallerlei.de/
+- Impressum: https://tallerlei.de/impressum.html
+- Privacy: https://tallerlei.de/datenschutz.html

@@ -37,6 +37,8 @@ jobs:
           test -s dist/tallerlei-homepage/browser/robots.txt
           test -s dist/tallerlei-homepage/browser/sitemap.xml
           test -s dist/tallerlei-homepage/browser/llms.txt
+          test -s dist/tallerlei-homepage/browser/impressum.html
+          test -s dist/tallerlei-homepage/browser/datenschutz.html
 
       - name: Install lftp
         run: sudo apt-get update && sudo apt-get install -y lftp
