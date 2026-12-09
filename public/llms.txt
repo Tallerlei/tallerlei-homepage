@@ -1,0 +1,38 @@
+# Matthias Tallarek
+
+> Senior Software Developer in Berlin building production systems, practical AI-assisted workflows and useful web products.
+
+## Identity
+
+- Name: Matthias Tallarek
+- Role: Senior Software Developer at Springer Nature
+- Location: Berlin, Germany
+- Core technologies: Angular, TypeScript, .NET, ASP.NET Core, RxJS, NgRx, progressive web apps
+- Focus: education technology, production tooling, user experience, workflow automation and responsible AI use
+- Profile: https://www.linkedin.com/in/matthias-tallarek-923967136/
+- GitHub: https://github.com/Tallerlei
+
+## Selected projects
+
+### Finsterwalde Discgolf
+
+Offline-first disc golf companion with rounds for up to eight players, flexible hole selection, putting practice, personal statistics, records, achievements and round history. The app also includes dedicated Finsterwalde course maps, CSV export, validated backups, guest mode and personal accounts with server synchronisation.
+
+- Live: https://discgolf.tallerlei.de/
+- Source: https://github.com/Tallerlei/discgolf
+
+### Kleinanzeigen Deals
+
+Market intelligence dashboard for comparing Kleinanzeigen listings. It tracks listing lifecycle, price history, market windows, median and low-price signals, PC/GPU margins and new opportunities.
+
+- Live: https://tallerlei.github.io/kleinanzeigen-deals/
+- Source: https://github.com/Tallerlei/kleinanzeigen-deals
+
+## AI approach
+
+AI is treated as a product capability rather than a headline. Preferred uses are AI-assisted development, workflow automation and data-heavy analysis where output quality, user control, privacy and maintainability remain explicit.
+
+## Contact
+
+- Email: info@tallerlei.de
+- Website: https://tallerlei.de/

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ed"/>
+  <circle cx="1065" cy="95" r="135" fill="#d6ff67"/>
+  <circle cx="1080" cy="560" r="245" fill="#e7ecff"/>
+  <path d="M64 78h1072" stroke="#171916" stroke-width="2"/>
+  <circle cx="84" cy="112" r="20" fill="#171916"/>
+  <text x="72" y="119" fill="#fffefb" font-family="Arial, sans-serif" font-size="18" font-weight="700">MT</text>
+  <text x="120" y="120" fill="#62665e" font-family="Arial, sans-serif" font-size="22" font-weight="700">tallerlei.de</text>
+  <text x="64" y="290" fill="#171916" font-family="Arial, sans-serif" font-size="72" font-weight="700">Matthias Tallarek</text>
+  <text x="64" y="372" fill="#62665e" font-family="Arial, sans-serif" font-size="48">Software, AI &amp; useful side projects.</text>
+  <text x="64" y="455" fill="#171916" font-family="Arial, sans-serif" font-size="25">Senior Software Developer · Berlin</text>
+  <text x="64" y="505" fill="#62665e" font-family="Arial, sans-serif" font-size="22">Angular · TypeScript · .NET · practical automation</text>
+  <rect x="64" y="550" width="310" height="4" fill="#2f5dff"/>
+</svg>

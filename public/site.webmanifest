@@ -1,0 +1,16 @@
+{
+  "name": "Matthias Tallarek",
+  "short_name": "Tallarek",
+  "description": "Personal homepage of Matthias Tallarek",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#f5f3ed",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
