@@ -28,6 +28,13 @@ Market intelligence dashboard for comparing Kleinanzeigen listings. It tracks li
 - Live: https://tallerlei.github.io/kleinanzeigen-deals/
 - Source: https://github.com/Tallerlei/kleinanzeigen-deals
 
+### Storyforge
+
+Mobile-first, browser-only AI tabletop RPG. A local TypeScript engine owns rules, checks, dice, HP, resources, inventory, oracle reveals and persistence; a BYOK language model narrates the already-resolved result and proposes validated next actions. Campaigns and imported Universe Packs are stored in the browser, with Gemini, Groq, OpenRouter and local Ollama provider options.
+
+- Live: https://tallerlei.github.io/storyforge-rpg/
+- Source: https://github.com/Tallerlei/storyforge-rpg
+
 ### Portfolio Analyzer
 
 Early concept for an AI-assisted portfolio workspace. It is intended to combine traceable financial metrics with AI-generated explanations, source visibility and user control. No live application or finished AI claims are represented yet.

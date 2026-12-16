@@ -4,7 +4,8 @@ Personal homepage for Matthias Tallarek at [tallerlei.de](https://tallerlei.de/)
 
 The site is a minimal, responsive Angular application with:
 
-- two featured personal projects: Finsterwalde Discgolf and Kleinanzeigen Deals;
+- three live personal products: Finsterwalde Discgolf, Kleinanzeigen Deals and Storyforge,
+  plus a Portfolio Analyzer concept;
 - a concise professional profile aligned with LinkedIn;
 - a practical AI and workflow-automation focus;
 - a small clubs and teams section;

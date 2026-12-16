@@ -63,6 +63,20 @@ const enGB = {
   pcTwoDays: 'PC · 2 days',
   priceHistory: 'Price history',
   opportunities: 'Actionable opportunities',
+  storyforgeCategory: 'AI tabletop RPG',
+  storyforgeSummary:
+    'A mobile-first, browser-only AI tabletop RPG where a local TypeScript engine resolves rules, dice, resources and persistence before the language model narrates.',
+  storyforgeProblem:
+    'keep an open-ended story moving without letting an AI silently change rules, resources, inventory or the outcome of a roll.',
+  storyforgeFeatureOne: 'Engine-authoritative d20, 3d20, d100 and 2d6+stat checks',
+  storyforgeFeatureTwo: 'BYOK Gemini, Groq, OpenRouter and Ollama provider profiles',
+  storyforgeFeatureThree: 'Persistent campaigns, recoverable turns and hidden oracle reveals',
+  storyforgeFeatureFour: 'Validated narration, next actions and custom Universe Packs',
+  storyforgePrivacy:
+    'No account or backend. API keys stay in this browser; a selected cloud provider receives prompts and campaign facts.',
+  storyforgePreview: 'Storyforge campaign preview with engine-resolved state and narration',
+  storyforgeEngineState: 'Authoritative engine state',
+  storyforgeNarration: 'AI narrates the fixed result',
   analyzerStage: 'In development · Concept preview',
   analyzerSummary:
     'An AI-assisted portfolio workspace that turns scattered portfolio data into a clear view of risk, concentration, performance and possible actions.',
@@ -191,6 +205,20 @@ const de: TranslationSet = {
   pcTwoDays: 'PC · 2 Tage',
   priceHistory: 'Preisverlauf',
   opportunities: 'Handlungsrelevante Chancen',
+  storyforgeCategory: 'KI-gestütztes Tabletop-RPG',
+  storyforgeSummary:
+    'Ein mobil optimiertes, browserbasiertes KI-Tabletop-RPG: Eine lokale TypeScript-Engine bestimmt Regeln, Würfel, Ressourcen und Persistenz, bevor das Sprachmodell erzählt.',
+  storyforgeProblem:
+    'Eine offene Geschichte soll in Bewegung bleiben, ohne dass eine KI unbemerkt Regeln, Ressourcen, Inventar oder das Ergebnis eines Wurfs verändert.',
+  storyforgeFeatureOne: 'Verbindliche W20-, 3W20-, W100- und 2W6+Wert-Proben in der Engine',
+  storyforgeFeatureTwo: 'BYOK-Profile für Gemini, Groq, OpenRouter und Ollama',
+  storyforgeFeatureThree: 'Gespeicherte Kampagnen, wiederholbare Züge und verborgene Orakel',
+  storyforgeFeatureFour: 'Validierte Erzählung, Folgeaktionen und eigene Universums-Pakete',
+  storyforgePrivacy:
+    'Kein Konto und kein Backend. API-Schlüssel bleiben im Browser; ein gewählter Cloud-Anbieter erhält Prompts und Kampagneninhalte.',
+  storyforgePreview: 'Storyforge-Kampagnenvorschau mit Engine-Status und Erzählung',
+  storyforgeEngineState: 'Verbindlicher Engine-Status',
+  storyforgeNarration: 'KI erzählt das feststehende Ergebnis',
   analyzerStage: 'In Entwicklung · Konzeptvorschau',
   analyzerSummary:
     'Ein KI-gestützter Portfolio-Arbeitsbereich, der verstreute Portfoliodaten in eine klare Sicht auf Risiken, Konzentration, Entwicklung und mögliche Schritte überführt.',
@@ -313,6 +341,20 @@ const zhCN: TranslationSet = {
   pcTwoDays: 'PC · 2 天',
   priceHistory: '价格历史',
   opportunities: '可执行机会',
+  storyforgeCategory: 'AI 桌面角色扮演游戏',
+  storyforgeSummary:
+    '一款以移动端为先、完全运行在浏览器中的 AI 桌面角色扮演游戏：本地 TypeScript 引擎先确定规则、骰子、资源与存档，再由语言模型叙事。',
+  storyforgeProblem:
+    '让开放式故事持续推进，同时避免 AI 在不为人知的情况下改变规则、资源、物品或掷骰结果。',
+  storyforgeFeatureOne: '由引擎权威裁定 d20、3d20、d100 与 2d6+属性检定',
+  storyforgeFeatureTwo: '支持 Gemini、Groq、OpenRouter 和 Ollama 的 BYOK 配置',
+  storyforgeFeatureThree: '持久化战役、可恢复回合与隐藏预言揭示',
+  storyforgeFeatureFour: '经过验证的叙事、后续行动与自定义宇宙包',
+  storyforgePrivacy:
+    '无需账户或后端。API 密钥保留在当前浏览器中；若选择云服务商，它会收到提示词和战役信息。',
+  storyforgePreview: '展示引擎裁定状态和叙事的 Storyforge 战役预览',
+  storyforgeEngineState: '由引擎权威维护状态',
+  storyforgeNarration: 'AI 叙述已确定的结果',
   analyzerStage: '开发中 · 概念预览',
   analyzerSummary:
     '一个 AI 辅助的投资组合工作区，将分散的数据转化为对风险、集中度、表现和后续行动的清晰视图。',

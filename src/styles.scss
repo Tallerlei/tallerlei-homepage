@@ -468,6 +468,15 @@ h3 {
   font-size: 0.78rem;
 }
 
+.privacy-note {
+  margin: 16px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
 .project-details {
   display: grid;
   gap: 9px;
@@ -628,6 +637,204 @@ h3 {
 
 .deals-media figcaption {
   color: rgb(255 255 255 / 55%);
+}
+
+.storyforge-media {
+  overflow: hidden;
+  color: #f5eedf;
+  background:
+    radial-gradient(circle at 72% 12%, rgb(184 105 255 / 22%), transparent 32%),
+    radial-gradient(circle at 15% 85%, rgb(217 168 78 / 12%), transparent 28%),
+    #16111d;
+}
+
+.storyforge-media::before {
+  position: absolute;
+  inset: 34px;
+  border: 1px solid rgb(217 168 78 / 14%);
+  border-radius: 24px;
+  content: '';
+  transform: rotate(-2deg);
+}
+
+.storyforge-media figcaption {
+  color: rgb(245 238 223 / 60%);
+}
+
+.storyforge-window {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow: hidden;
+  padding: 26px;
+  border: 1px solid rgb(217 168 78 / 22%);
+  border-radius: 20px;
+  background:
+    linear-gradient(145deg, rgb(255 255 255 / 4%), transparent 46%),
+    rgb(24 19 30 / 96%);
+  box-shadow: 0 30px 70px rgb(0 0 0 / 38%);
+  transform: rotate(0.8deg);
+}
+
+.storyforge-topbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgb(255 255 255 / 9%);
+}
+
+.storyforge-topbar > div {
+  min-width: 0;
+}
+
+.storyforge-topbar small,
+.storyforge-campaign small,
+.storyforge-resolution small,
+.storyforge-state small {
+  display: block;
+  color: #a79daf;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.storyforge-topbar strong {
+  display: block;
+  margin-top: 2px;
+  overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.storyforge-mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border: 1px solid rgb(217 168 78 / 42%);
+  border-radius: 11px;
+  color: #f3d18e;
+  background: rgb(217 168 78 / 10%);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+}
+
+.engine-pill {
+  margin-left: auto;
+  padding: 5px 8px;
+  border: 1px solid rgb(130 222 164 / 24%);
+  border-radius: 100px;
+  color: #9fe0b5;
+  background: rgb(130 222 164 / 7%);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.storyforge-campaign {
+  padding: 28px 3px 25px;
+}
+
+.storyforge-campaign strong {
+  display: block;
+  max-width: 440px;
+  margin: 9px 0 12px;
+  color: #fff8e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.storyforge-campaign p {
+  max-width: 480px;
+  margin: 0;
+  color: #c9c0d0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.storyforge-resolution {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 0 -4px 18px;
+  padding: 15px;
+  border: 1px solid rgb(184 105 255 / 22%);
+  border-radius: 14px;
+  background: rgb(184 105 255 / 7%);
+}
+
+.dice-badge {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border-radius: 12px;
+  color: #201428;
+  background: #c994f0;
+  font-size: 0.68rem;
+  font-weight: 900;
+}
+
+.storyforge-resolution strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.78rem;
+}
+
+.resolution-state {
+  margin-left: auto;
+  color: #a8dcb8;
+  font-size: 0.67rem;
+  font-weight: 700;
+}
+
+.storyforge-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.storyforge-action {
+  padding: 10px 12px;
+  border: 1px solid rgb(255 255 255 / 9%);
+  border-radius: 10px;
+  color: #bdb4c4;
+  background: rgb(255 255 255 / 3%);
+  font-size: 0.68rem;
+  text-align: center;
+}
+
+.storyforge-action.active {
+  border-color: rgb(217 168 78 / 38%);
+  color: #f6dfae;
+  background: rgb(217 168 78 / 8%);
+}
+
+.storyforge-state {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid rgb(255 255 255 / 9%);
+}
+
+.storyforge-state strong {
+  display: block;
+  margin-top: 4px;
+  color: #eee7f2;
+  font-size: 0.78rem;
 }
 
 .analyzer-media {
@@ -1230,6 +1437,30 @@ h3 {
 
   .project-media figcaption {
     gap: 20px;
+  }
+
+  .storyforge-media::before {
+    inset: 18px;
+  }
+
+  .storyforge-window {
+    padding: 19px;
+  }
+
+  .storyforge-topbar {
+    align-items: flex-start;
+  }
+
+  .engine-pill {
+    display: none;
+  }
+
+  .storyforge-campaign {
+    padding-block: 22px;
+  }
+
+  .storyforge-actions {
+    grid-template-columns: 1fr;
   }
 
   .phone-feature-list {
