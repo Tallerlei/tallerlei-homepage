@@ -80,5 +80,11 @@ export class App {
     document
       .querySelector<HTMLMetaElement>('meta[property="og:description"]')
       ?.setAttribute('content', metadata.description);
+    document
+      .querySelector<HTMLMetaElement>('meta[name="twitter:title"]')
+      ?.setAttribute('content', metadata.title);
+    document
+      .querySelector<HTMLMetaElement>('meta[name="twitter:description"]')
+      ?.setAttribute('content', metadata.description);
   }
 }

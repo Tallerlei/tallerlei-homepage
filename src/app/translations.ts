@@ -436,21 +436,21 @@ export const metadataByLanguage: Record<
   { title: string; description: string; ogLocale: string }
 > = {
   de: {
-    title: 'Matthias Tallarek — Senior Software Developer & KI',
+    title: 'Programmierer Finsterwalde & Elbe-Elster — Matthias Tallarek',
     description:
-      'Matthias Tallarek ist Senior Software Developer in Berlin und entwickelt Produktionssysteme, praktische KI-Workflows und persönliche Webprodukte.',
+      'Programmierer in Finsterwalde und Elbe-Elster: Matthias Tallarek entwickelt als Senior Software Developer Webanwendungen, KI-Workflows und persönliche Softwareprodukte.',
     ogLocale: 'de_DE',
   },
   'en-GB': {
-    title: 'Matthias Tallarek — Senior Software Developer & AI Solutions',
+    title: 'Programmierer Finsterwalde & Elbe-Elster — Matthias Tallarek',
     description:
-      "I'm Matthias Tallarek, a Senior Software Developer in Berlin building production systems, practical AI workflows and personal web products.",
+      'Programmierer in Finsterwalde und Elbe-Elster: Matthias Tallarek builds production-ready web applications, practical AI workflows and personal software products.',
     ogLocale: 'en_GB',
   },
   'zh-CN': {
-    title: 'Matthias Tallarek — 高级软件开发工程师与 AI',
+    title: 'Programmierer Finsterwalde & Elbe-Elster — Matthias Tallarek',
     description:
-      'Matthias Tallarek 是柏林的高级软件开发工程师，专注于生产系统、务实 AI 工作流与个人 Web 产品。',
+      'Programmierer in Finsterwalde und Elbe-Elster: Matthias Tallarek 是高级软件开发工程师，开发生产级 Web 应用、务实 AI 工作流与个人软件产品。',
     ogLocale: 'zh_CN',
   },
 };

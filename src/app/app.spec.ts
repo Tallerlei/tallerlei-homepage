@@ -47,7 +47,7 @@ describe('App', () => {
 
     expect(document.documentElement.lang).toBe('de');
     expect(compiled.querySelector('h1')?.textContent).toContain('Ich entwickle nützliche Software');
-    expect(document.title).toContain('Senior Software Developer & KI');
+    expect(document.title).toContain('Programmierer Finsterwalde & Elbe-Elster');
     expect(compiled.querySelector('select')?.getAttribute('aria-label')).toBe('Sprache');
     expect(compiled.querySelector<HTMLSelectElement>('select')?.value).toBe('de');
   });

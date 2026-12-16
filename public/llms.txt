@@ -1,12 +1,13 @@
 # Matthias Tallarek
 
-> Senior Software Developer in Berlin building production systems, practical AI-assisted workflows and useful web products.
+> Programmer based in Finsterwalde in the Elbe-Elster district, working as a Senior Software Developer in Berlin and building production systems, practical AI-assisted workflows and useful web products.
 
 ## Identity
 
 - Name: Matthias Tallarek
 - Role: Senior Software Developer at Springer Nature
-- Location: Berlin, Germany
+- Home location: Finsterwalde, Elbe-Elster, Brandenburg, Germany
+- Work location: Berlin, Germany
 - Core technologies: Angular, TypeScript, .NET, ASP.NET Core, RxJS, NgRx, progressive web apps
 - Focus: education technology, production tooling, user experience, workflow automation and responsible AI use
 - Profile: https://www.linkedin.com/in/matthias-tallarek-923967136/
